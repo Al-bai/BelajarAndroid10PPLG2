@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BelajarAndroid10PPLG2</string>
+
+    <string name="input">Masukkan Username</string>
+
+    <string name="output">Hello, </string>
+    <string name="send">Kirim</string>
+
+    <string name="text">
+        Dengan masuk di sini, kamu menyetujui
+        <font color="#1E9A63">Syarat &amp;
+        \n Ketentuan</font> serta <font color="#1E9A63">Kebijakan Privasi</font> Tokopedia
+    </string>
+
+</resources>

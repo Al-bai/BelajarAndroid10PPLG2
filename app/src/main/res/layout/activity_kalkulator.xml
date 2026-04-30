@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Kalkulator"
+    android:background="@color/white">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KALKULATOR"
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#6438A9"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="50dp">
+
+
+
+    <EditText
+        android:id="@+id/edAngka1"
+        android:inputType="numberDecimal"
+        android:layout_margin="10dp"
+        android:hint="Angka 1"
+        android:layout_height="50dp"
+        android:paddingLeft="10dp"
+        android:layout_width="match_parent"
+        android:background="@drawable/bg_edittext"/>
+
+    <EditText
+        android:id="@+id/edAngka2"
+        android:inputType="numberDecimal"
+        android:layout_margin="10dp"
+        android:hint="Angka 2"
+        android:paddingLeft="10dp"
+        android:layout_height="50dp"
+        android:layout_width="match_parent"
+        android:background="@drawable/bg_edittext"
+       />
+
+    <LinearLayout
+        android:layout_margin="10dp"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal">
+
+        <Button
+            android:id="@+id/btnTambah"
+            android:text="+"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_button"
+            android:layout_margin="3dp"/>
+
+        <Button
+            android:id="@+id/btnKurang"
+            android:text="-"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_button"
+            android:layout_margin="3dp"/>
+
+        <Button
+            android:id="@+id/btnKali"
+            android:text="x"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_button"
+            android:layout_margin="3dp"/>
+        <Button
+            android:id="@+id/btnBagi"
+            android:text="/"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_button"
+            android:layout_margin="3dp"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvHasil"
+        android:layout_margin="10dp"
+        android:text="hasil"
+        android:textSize="30sp"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_button"
+        android:layout_gravity="center"
+        android:text="reset"/>
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

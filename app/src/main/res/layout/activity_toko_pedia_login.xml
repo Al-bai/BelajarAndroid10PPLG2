@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/footer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+
+            android:id="@+id/main"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:context=".TokoPediaLogin">
+
+            <ImageButton
+                android:id="@+id/imgbtnArrow"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:layout_margin="15dp"
+                android:background="@null"
+                android:contentDescription="arrowout"
+                android:scaleType="centerCrop"
+                android:src="@drawable/arrowleft"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageButton
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_margin="22dp"
+                android:background="@null"
+                android:contentDescription="ask helping"
+                android:scaleType="centerCrop"
+                android:src="@drawable/help"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvHead"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="28dp"
+                android:layout_marginTop="25dp"
+                android:fontFamily="@font/interbold"
+                android:text="Masuk ke Tokopedia"
+                android:textSize="30sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/imgbtnArrow" />
+
+            <LinearLayout
+                android:id="@+id/lineParent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="26dp"
+                android:layout_marginTop="23dp"
+                android:layout_marginEnd="26dp"
+                android:orientation="vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvHead">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="62dp">
+
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bgnumber"
+                        android:fontFamily="@font/interregular"
+                        android:hint="Contoh: 08123456789"
+                        android:inputType="numberDecimal"
+                        android:paddingStart="56dp"
+                        android:textColor="#ACB5BE"
+                        android:textSize="20sp" />
+
+                    <ImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_gravity="start|center_vertical"
+                        android:layout_marginStart="16dp"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/phone" />
+                </FrameLayout>
+
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="62dp"
+                    android:layout_marginTop="13dp"
+                    android:background="@drawable/bgnext"
+                    android:fontFamily="@font/interbold"
+                    android:text="Lanjut"
+                    android:textColor="#A4ACBF"
+                    android:textSize="20sp"
+                    app:backgroundTint="@null" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="46dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="2dp"
+                        android:layout_weight="2"
+                        android:background="#B9B9B9" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/intermedium"
+                        android:paddingHorizontal="8dp"
+                        android:text="atau masuk dengan"
+                        android:textColor="#B9B9B9"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="2dp"
+                        android:layout_weight="2"
+                        android:background="#B9B9B9" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="71dp"
+                        android:layout_marginTop="15dp">
+
+                        <Button
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bgoption"
+                            android:fontFamily="@font/intersemibold"
+                            android:gravity="center"
+                            android:paddingStart="18dp"
+                            android:text="Sidik Jari"
+                            android:textColor="#666666"
+                            android:textSize="20sp"
+                            app:backgroundTint="@null" />
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_gravity="start|center_vertical"
+                            android:layout_marginStart="16dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/finger" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="71dp"
+                        android:layout_marginTop="7dp">
+
+                        <Button
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bgoption"
+                            android:fontFamily="@font/intersemibold"
+                            android:gravity="center"
+                            android:paddingStart="18dp"
+                            android:text="Google"
+                            android:textColor="#666666"
+                            android:textSize="20sp"
+                            app:backgroundTint="@null" />
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_gravity="start|center_vertical"
+                            android:layout_marginStart="16dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/google" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="71dp"
+                        android:layout_marginTop="7dp">
+
+                        <Button
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bgoption"
+                            android:fontFamily="@font/intersemibold"
+                            android:gravity="center"
+                            android:paddingStart="18dp"
+                            android:text="E-mail"
+                            android:textColor="#666666"
+                            android:textSize="20sp"
+                            app:backgroundTint="@null" />
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_gravity="start|center_vertical"
+                            android:layout_marginStart="16dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/email" />
+                    </FrameLayout>
+
+                    <FrameLayout
+
+                        android:layout_width="match_parent"
+                        android:layout_height="71dp"
+                        android:layout_marginTop="7dp">
+
+                        <Button
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bgoption"
+                            android:fontFamily="@font/intersemibold"
+                            android:gravity="center"
+                            android:paddingStart="18dp"
+                            android:text="Tiktok Shop"
+                            android:textColor="#666666"
+                            android:textSize="20sp"
+                            app:backgroundTint="@null" />
+
+                        <ImageView
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:layout_gravity="start|center_vertical"
+                            android:layout_marginStart="16dp"
+                            android:scaleType="centerInside"
+                            android:src="@drawable/tiktok" />
+                    </FrameLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv6"
+                android:layout_marginTop="15dp"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/intermedium"
+                android:text="@string/text"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textSize="14sp"
+                android:gravity="center"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/lineParent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+    <FrameLayout
+        android:id="@+id/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:background="#F0F3F8">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center_horizontal|center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="62dp"
+                android:gravity="center"
+                android:text="Belum punya akun? "
+                android:fontFamily="@font/intermedium"
+                android:textSize="17dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="62dp"
+                android:gravity="center"
+                android:text="Daftar Sekarang"
+                android:fontFamily="@font/intermedium"
+                android:textColor="#1E9A63"
+                android:textSize="17dp"/>
+        </LinearLayout>
+
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
