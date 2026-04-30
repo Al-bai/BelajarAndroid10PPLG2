@@ -8,7 +8,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".DetailListMovie"
-    android:padding="16dp"
+    android:padding="17dp"
     android:background="@color/black">
 
     <com.google.android.material.card.MaterialCardView
